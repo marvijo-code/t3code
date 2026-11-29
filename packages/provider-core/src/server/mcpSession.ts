@@ -2,8 +2,10 @@ import type { EnvironmentId, ProviderInstanceId, ThreadId } from "@t3tools/contr
 import type * as Effect from "effect/Effect";
 
 /**
- * Sent by MCP clients that cannot defer tools themselves. The T3 MCP server then
- * lists only a core set plus `tool_search`, which lists the rest on demand.
+ * Sent by MCP clients that cannot defer tools themselves. `"deferred"` lists a core set plus
+ * `tool_search` (for clients that reload on `notifications/tools/list_changed`); `"deferred-proxy"`
+ * keeps a fixed core set plus `tool_search` (with schemas) and `tool_call` (for clients that
+ * freeze their toolbox per turn).
  */
 export const MCP_TOOL_EXPOSURE_HEADER = "t3-tool-exposure";
 
