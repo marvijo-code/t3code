@@ -1,5 +1,7 @@
 # T3 Code
 
+> **Fork policy (`marvijo-code/t3code`):** Follow global rules (`C:\dev\ai-tools\global\AGENTS.md`) for commit, push, PR, merge, and no-AI-attribution policy (global rules win over any conflicting upstream block below).
+
 T3 Code is a minimal GUI for coding agents. A Node WebSocket server wraps provider CLIs and agents (Codex, Claude Code, Cursor, Grok, OpenCode, Antigravity) and serves web, desktop, and mobile clients.
 
 You can think of T3 Code as an open source "bring-your-own-subscription" alternative to apps like Claude Desktop, Codex App, Cursor Glass and Conductor.
@@ -114,9 +116,9 @@ For authorized mobile verification, a missing or outdated native client is a bui
 
 ## Pull requests
 
-- Never make a PR unless the developer explicitly asks you to do so.
+- Follow global rules (`C:\dev\ai-tools\global\AGENTS.md`) for commit, push, PR, and merge policy (no AI attribution in commits or PRs).
 - Conventional commit titles, plain language: `fix(web): new threads no longer spike CPU`.
-- Body: the problem in a sentence or two, then how you fixed it. End with the model and harness that did the work.
+- Body: the problem in a sentence or two, then how you fixed it.
 - UI changes need before/after images. Motion or timing needs a short video.
 - Upload PR evidence to GitHub. Never commit PR-only screenshots or assets such as `.github/pr-assets/`.
 - One concern per PR. If the description says "also", split it.
